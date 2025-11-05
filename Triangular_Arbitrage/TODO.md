@@ -1,9 +1,0 @@
-- [x] Create README.md with title and description of the triangular arbitrage bot
-- [x] Explain what triangular arbitrage is
-- [x] Add prerequisites section (Go, Ethereum RPC, etc.)
-- [x] Add configuration section (constants, tokens, etc.)
-- [x] Provide step-by-step code breakdown
-- [x] Add running instructions
-- [x] Explain output (CSV, console logs)
-- [x] Add warnings and disclaimers
-- [x] Add detailed comments to main.go for better code understanding
